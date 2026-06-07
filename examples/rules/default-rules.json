@@ -1,0 +1,33 @@
+{
+  "error_spike": {
+    "enabled": true,
+    "window_minutes": 15,
+    "min_events": 3,
+    "baseline_multiplier": 2.0,
+    "severity": "high"
+  },
+  "slow_request": {
+    "enabled": true,
+    "threshold_ms": 1200,
+    "min_events": 2,
+    "severity": "medium"
+  },
+  "status_code_anomaly": {
+    "enabled": true,
+    "min_count": 2,
+    "error_rate_threshold": 0.4,
+    "tracked_status_prefixes": ["4", "5"],
+    "severity": "high"
+  },
+  "duplicate_stack": {
+    "enabled": true,
+    "min_occurrences": 2,
+    "severity": "medium"
+  },
+  "suspicious_client": {
+    "enabled": true,
+    "ip_watchlist": ["198.51.100.99"],
+    "ua_patterns": ["sqlmap", "curl/", "python-requests", "Go-http-client"],
+    "severity": "medium"
+  }
+}

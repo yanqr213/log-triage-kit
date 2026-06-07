@@ -1,0 +1,3 @@
+{"timestamp":"2026-06-07T10:00:00Z","level":"info","message":"worker started","service":"jobs"}
+{"timestamp":"2026-06-07T10:02:00Z","level":"error","message":"queue lag high","service":"jobs","duration_ms":1800,"ip":"198.51.100.30","user_agent":"Go-http-client/1.1"}
+{"timestamp":"2026-06-07T10:04:00Z","level":"error","message":"queue lag high","service":"jobs","duration_ms":1820,"ip":"198.51.100.30","user_agent":"Go-http-client/1.1"}

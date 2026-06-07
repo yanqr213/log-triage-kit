@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-triage-kit"
+version = "0.1.0"
+description = "Local-first log triage and attribution CLI for nginx, app, jsonl, and plain text logs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Log Triage Kit Contributors" }
+]
+keywords = ["logs", "observability", "triage", "cli", "sre"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: System :: Logging",
+  "Topic :: Software Development :: Quality Assurance"
+]
+
+[project.scripts]
+log-triage-kit = "log_triage_kit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yanqr213/log-triage-kit"
+Issues = "https://github.com/yanqr213/log-triage-kit/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
